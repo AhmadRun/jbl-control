@@ -1,4 +1,4 @@
-# JBL Control for Omarchy
+# JBL Control for Omarchy (VIBE CODING)
 
 JBL earbuds and headphones in the [Omarchy](https://omarchy.org/) bar: left/right/case battery,
 noise cancelling / Ambient Aware / TalkThru, EQ, VoiceAware and the rest of the JBL Headphones
